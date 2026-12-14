@@ -21,33 +21,31 @@ The screenshots below show the main screen in different states: all expenses, a 
 
 The main screen shows the total spent, the new-expense form, title search, category filters, and saved expenses. In this example, Lunch (Rs. 450.00) and Fuel (Rs. 4,800.00) add up to Rs. 5,250.00.
 
-![Expense list with total spent and two expenses](file:///C:/Users/Pasindu/Downloads/WhatsApp%20Image%202026-12-14%20at%2023.45.53.jpeg)
+![Expense list with total spent and two expenses](docs/screenshots/01-expense-list.jpeg)
 
 ### Updated expense
 
 This view shows a changed Food expense titled “Lunch -Rice” with an amount of Rs. 900.00. The overall total is Rs. 5,700.00.
 
-![Expense list after changing an expense](file:///C:/Users/Pasindu/Downloads/WhatsApp%20Image%202026-12-14%20at%2023.45.54.jpeg)
+![Expense list after changing an expense](docs/screenshots/02-updated-expense.jpeg)
 
 ### Category filter
 
 Selecting Food filters the list to Food expenses and changes the summary to the Food total. Here, only the Rs. 900.00 Lunch -Rice expense is shown.
 
-![Food category filter and category total](file:///C:/Users/Pasindu/Downloads/WhatsApp%20Image%202026-12-14%20at%2023.45.56.jpeg)
+![Food category filter and category total](docs/screenshots/03-food-filter.jpeg)
 
 ### Empty state
 
 When there are no saved expenses matching the current search and category filter, the app displays “No matching expenses found.”
 
-![Empty expense list](file:///C:/Users/Pasindu/Downloads/WhatsApp%20Image%202026-12-14%20at%2023.45.48.jpeg)
+![Empty expense list](docs/screenshots/04-empty-state.jpeg)
 
 ### Edit expense
 
 Tap an expense card to load its current title, amount, and category into the form. The selected card is highlighted; choose **Update Expense** to save or **Cancel** to leave the record unchanged.
 
-![Expense edit form with the selected item highlighted](file:///C:/Users/Pasindu/Downloads/WhatsApp%20Image%202026-12-14%20at%2023.45.53%20%281%29.jpeg)
-
-> **Screenshot links:** These images currently reference the original files in the author's Downloads folder, so they display only on that computer. To make them visible to everyone on GitHub, copy the five images into a folder such as `docs/screenshots/` and change the image links above to relative paths.
+![Expense edit form with the selected item highlighted](docs/screenshots/05-edit-expense.jpeg)
 
 ## Requirements
 
